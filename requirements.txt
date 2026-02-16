@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+tensorflow
+joblib
+matplotlib
+seaborn
+fastapi
+uvicorn
+pydantic
